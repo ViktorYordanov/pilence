@@ -29,53 +29,72 @@
             <!--img src="{{ asset('images/desen_lilav.svg') }}" class="hero__right_bush_3"-->
         </section>
 
-        <section id="services" class="section section--muted">
+        <section class="section section--muted home-section-services">
             <div class="container">
                 <h2 class="section__title">{{ 'services.title'|trans }}</h2>
                 <div class="cakes-grid">
                     <div class="cake-wrapper">
                         <a href="{{ path('app_service', {slug: 'logo-design'}) }}">
-                            <img src="{{ asset('images/cake_logo_design.svg') }}" alt="logo design">
+                            <img src="{{ asset('images/cake_logo_design.svg') }}" alt="{{ ('portfolio.tags.logo_design')|trans }}">
                         </a>
                     </div>
                     <div class="cake-wrapper">
                         <a href="{{ path('app_service', {slug: 'brand-identity'}) }}">
-                            <img src="{{ asset('images/cake_brand_identity.svg') }}" alt="brand identity">
+                            <img src="{{ asset('images/cake_brand_identity.svg') }}" alt="{{ ('portfolio.tags.brand_identity')|trans }}">
+                        </a>
+                    </div>
+                    <div class="cake-wrapper">
+                        <a href="{{ path('app_service', {slug: 'print-material'}) }}">
+                            <img src="{{ asset('images/cake_print_materials.svg') }}" alt="{{ ('portfolio.tags.print_material')|trans }}">
+                        </a>
+                    </div>
+                    <div class="cake-wrapper">
+                        <a href="{{ path('app_service', {slug: 'social-media'}) }}">
+                            <img src="{{ asset('images/cake_social_media.svg') }}" alt="{{ ('portfolio.tags.social_media')|trans }}">
                         </a>
                     </div>
                 </div>
             </div>
         </section>
 
-        {#
-        <section id="portfolio" class="section">
+        <section class="section">
             <div class="container">
-                <h2 class="section__title">{{ 'portfolio.title'|trans }}</h2>
-                <p class="section__lead">{{ 'portfolio.lead'|trans }}</p>
-                <div class="card-grid">
-                    <article class="card">
-                        <h3 class="card__title">{{ 'portfolio.card_one.title'|trans }}</h3>
-                        <p class="card__text">{{ 'portfolio.card_one.text'|trans }}</p>
-                    </article>
-                    <article class="card">
-                        <h3 class="card__title">{{ 'portfolio.card_two.title'|trans }}</h3>
-                        <p class="card__text">{{ 'portfolio.card_two.text'|trans }}</p>
-                    </article>
-                    <article class="card">
-                        <h3 class="card__title">{{ 'portfolio.card_three.title'|trans }}</h3>
-                        <p class="card__text">{{ 'portfolio.card_three.text'|trans }}</p>
-                    </article>
+                <h2 class="section__title">Кой е майсторът на тортата?</h2>
+                <div class="home-about-me-wrapper">
+                    <div class="home-about-me--content">
+                        <p>Аз съм Снежи и с моя пернат помощник в дизайн магията – <span class="home-about-me__accent">Чoпи</span> ви изкушаваме да опитате от нашата дизайн торта. Сътворихме я с любов и дързост за необикновеност.</p>
+                        <p>Което и парче от нея да изберете, ще откриете 3 основни съставки:</p>
+                        <ul>
+                            <li><span class="home-about-me__accent">Неповторима и ясна идея</span>, родена от вашите хрумки и мечти за различност</li>
+                            <li><span class="home-about-me__accent">Жизнеспособност</span> на всеки дизайн елемент, без сляпо следване на тенденции; последователност и интеграция в идентичността на вашия бранд и бизнес целите ви</li>
+                            <li><span class="home-about-me__accent">Пластичност</span>, с която леко се творят нови визуални проекти с вашата отличителна нишка, без да се започва от нулата</li>
+                        </ul>
+                        <p class="home-about-me__accent">Това е дизайн, труден за копиране.</p>
+                        <p>За да ви „прочитат“ и разбират от пръв поглед клиентите.</p>
+                    </div>
+                    <div class="home-about-me--image">
+                    </div>
+                </div>
+                <div class="home-cta-wrapper">
+                    <a href="#" class="home-cta">Избери парче</a>
                 </div>
             </div>
         </section>
-#}
 
-        <section id="about" class="section">
-            <div class="container container--narrow">
+        <section class="section">
+            <div class="container">
                 <h2 class="section__title">{{ 'about.title'|trans }}</h2>
-                <p class="section__text">
-                    {{ 'about.text'|trans }}
-                </p>
+                <div class="home-process-steps-wrapper">
+                    <ul class="home-process-steps">
+                        <li class="home-process-steps-item is-done"><strong>Post a contest</strong></li>
+                        <li class="home-process-steps-item is-done"><strong>Award an entry</strong>
+                        Got more entries that you love? Buy more entries anytime! Just hover on your favorite entry and click the Buy button
+                        </li>
+                        <li class="home-process-steps-item current"><strong>Post a contest</strong></li>
+                        <li class="home-process-steps-item"><strong>Handover</strong></li>
+                        <li class="home-process-steps-item"><strong>Provide feedback</strong></li>
+                    </ul>
+                </div>
             </div>
         </section>
     </main>

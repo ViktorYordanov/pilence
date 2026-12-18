@@ -153,6 +153,19 @@ main {
     max-width: 720px;
 }
 
+.text-yellow {
+    color: var(--color-yellow) !important;
+}
+.text-accent {
+    color: var(--color-accent) !important;
+}
+.text-blue {
+    color: var(--color-blue) !important;
+}
+.text-purple {
+    color: var(--color-purple) !important;
+}
+
 /* Keyboard focus */
 a:focus-visible,
 button:focus-visible {
@@ -506,7 +519,7 @@ a.lang-switch__item:focus-visible {
 
 /* ---------- Sections ---------- */
 .section {
-    padding: clamp(3rem, 7vw, 5rem) 0;
+    padding: clamp(1rem, 1.5vw, 2rem) 0
     /* scroll-margin-top: var(--header-height); */
 }
 
@@ -515,11 +528,12 @@ a.lang-switch__item:focus-visible {
 }
 
 .section__title {
-    margin: 0 0 .5rem;
+    margin: 0 0 1.5rem;
     font-family: var(--font-display);
     font-size: clamp(1.75rem, 3.8vw, 2.5rem);
     font-weight: 600;
     letter-spacing: normal;
+    text-align: center;
 }
 
 /* Utility: opt any heading or highlight into the display serif */
@@ -680,6 +694,148 @@ a.lang-switch__item:focus-visible {
     }
 }
 
+/* ---------- Homepage ---------- */
+.home-cta-wrapper {
+    text-align: center;
+    margin: 1rem 0;
+}
+.home-cta {
+    display: inline-block;
+    margin-top: .5rem;
+    padding: .10rem .5rem;
+    border: 1px solid var(--color-accent);
+    border-radius: 25px;
+    background-color: var(--color-accent);
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: .9rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+}
+.home-cta:hover,
+.home-cta:focus-visible {
+    color: var(--color-accent);
+    background-color: transparent;
+    border-color: var(--color-accent);
+}
+
+.home-section-services {
+    padding-top: 200px;
+    text-align: center;
+}
+
+.home-about-me-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 3rem;
+}
+.home-about-me--content {
+    padding: 0 1.5rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-yellow);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: transform .2s ease, border-color .2s ease;
+    font-size: 1rem;
+    color: var(--color-text);
+    text-align: left;
+}
+
+.home-about-me--content:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-line-strong);
+}
+
+.home-about-me__accent {
+    color: var(--color-yellow);
+    font-weight: 800;
+}
+
+.home-process-steps {
+  position: relative;
+  padding-left: 45px;
+  list-style: none;
+}
+
+.home-process-steps::before {
+  display: inline-block;
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 15px;
+  width: 10px;
+  height: 100%;
+  border-left: 2px solid #CCC;
+}
+
+.home-process-steps-item {
+  position: relative;
+  counter-increment: list;
+}
+
+.home-process-steps-item:not(:last-child) {
+  padding-bottom: 20px;
+}
+
+.home-process-steps-item::before {
+  display: inline-block;
+  content: '';
+  position: absolute;
+  left: -30px;
+  height: 100%;
+  width: 10px;
+}
+
+.home-process-steps-item::after {
+  content: '';
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: -37px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #CCC;
+  border-radius: 50%;
+  background-color: #FFF;
+}
+
+.home-process-steps-item.is-done::before {
+  border-left: 2px solid green;
+}
+
+.home-process-steps-item.is-done::after {
+  content: "✔";
+  font-size: 10px;
+  color: #FFF;
+  text-align: center;
+  border: 2px solid green;
+  background-color: green;
+}
+
+.home-process-steps-item.current::before {
+  border-left: 2px solid green;
+}
+
+.home-process-steps-item.current::after {
+  content: counter(list);
+  padding-top: 1px;
+  width: 19px;
+  height: 18px;
+  top: -4px;
+  left: -40px;
+  font-size: 14px;
+  text-align: center;
+  color: green;
+  border: 2px solid green;
+  background-color: white;
+}
+
+.home-process-steps strong {
+  display: block;
+}
+
 /* ---------- Portfolio page ---------- */
 .portfolio-filter {
     display: flex;
@@ -821,17 +977,25 @@ a.lang-switch__item:focus-visible {
 }
 
 /* ---------- Service page ---------- */
-.service-hero {
-    padding: clamp(3rem, 8vw, 6rem) 0;
-    background: linear-gradient(180deg, var(--color-bg-muted), var(--color-bg));
-    /* scroll-margin-top: var(--header-height); */
+.service-section-title {
+    margin-top: var(--header-height);
+}
+
+.service-section-title h1 {
+    margin: 0 0 0.75rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 6vw, 3rem);
+    font-weight: 600;
+    line-height: 1.05;
+    color: var(--color-muted);
+    text-align: center;
 }
 
 .service-hero__wrapper {
     display: grid;
-    grid-template-columns: 1fr 300px;
+    grid-template-columns: 1fr 400px;
     gap: 3rem;
-    align-items: flex-start;
+    align-items: center;
 }
 
 .service-hero__content {
@@ -839,24 +1003,24 @@ a.lang-switch__item:focus-visible {
 }
 
 .service-hero__title {
-    margin: 0 0 0.75rem;
+    margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-size: clamp(1.5rem, 6vw, 3rem);
     font-weight: 600;
     line-height: 1.05;
-    color: var(--color-yellow);
+    color: var(--color-text);
 }
 
 .service-hero__subtitle {
     margin: 0;
-    font-size: 1rem;
-    color: var(--color-muted);
+    font-size: 1.2rem;
+    color: var(--color-text);
     letter-spacing: 0.04em;
 }
 
 .service-hero__image {
     width: 100%;
-    max-width: 300px;
+    max-width: 400px;
 }
 
 .service-hero__image svg {
@@ -866,12 +1030,14 @@ a.lang-switch__item:focus-visible {
 }
 
 .description-box {
-    padding: 1.5rem;
+    padding: 0 1.5rem;
     background-color: var(--color-surface);
     border: 1px solid var(--color-yellow);
     border-radius: var(--radius);
     box-shadow: var(--shadow);
     transition: transform .2s ease, border-color .2s ease;
+    font-size: 1rem;
+    color: var(--color-text);
 }
 
 .description-box:hover {
@@ -879,10 +1045,9 @@ a.lang-switch__item:focus-visible {
     border-color: var(--color-line-strong);
 }
 
-.description-box__text {
-    margin: 0;
-    font-size: 0.95rem;
-    color: var(--color-muted);
+.description-box__accent {
+    color: var(--color-yellow);
+    font-weight: 800;
 }
 
 /* Benefits grid */
@@ -914,8 +1079,8 @@ a.lang-switch__item:focus-visible {
 }
 
 .benefit-card .svg-inline--fa {
-    font-size: 1.7rem;
-    padding: 7px;
+    font-size: 1.4rem;
+    padding: 14px 10px;
     border-radius: 100%;
     background-color: var(--color-purple);
 }
@@ -1033,7 +1198,7 @@ a.lang-switch__item:focus-visible {
     }
 
     .service-hero__image {
-        max-width: 250px;
+        max-width: 200px;
     }
 
     .packages-grid {

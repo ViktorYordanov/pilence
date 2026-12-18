@@ -12,41 +12,42 @@
     {{ include('_partials/_header.html.twig', {active: 'services'}) }}
 
     <main>
-        {# Hero section with title and subtitle on the left, image on the right #}
-        <section class="service-hero">
-            <div class="container">
-                <div class="service-hero__wrapper">
-                    <div class="service-hero__content">
-                        <h1 class="service-hero__title">
-                            {% if app.request.locale == 'bg' %}
-                                {{ service.title_bg }}
-                            {% else %}
-                                {{ service.title_en }}
-                            {% endif %}
-                        </h1>
-                        <p class="service-hero__subtitle">{{ service.subtitle }}</p>
-                    </div>
-                    <div class="service-hero__image" aria-hidden="true">
-                        
-                    </div>
-                </div>
+        <section class="section service-section-title">
+            <div class="container container--narrow">
+                <h1 class="service-hero__title">
+                    {% if app.request.locale == 'bg' %}
+                        Дизайн на лого, с което пишете вашата страница от историята
+                    {% else %}
+                        {{ service.title_en }}
+                    {% endif %}
+                </h1>
             </div>
         </section>
 
-        {# Long description section with alternated background #}
-        <section class="section">
+        {# Hero section with title and subtitle on the left, image on the right #}
+        <section class="section service-hero">
             <div class="container">
-                <div class="description-box">
-                    <p class="description-box__text">
-                        {% if app.request.locale == 'bg' %}
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                            It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
-
-                        {% else %}
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                            It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
-                        {% endif %}
-                    </p>
+                <div class="service-hero__wrapper">
+                    <div class="service-hero__content">
+                        <div class="description-box">
+                            <div class="description-box__text">
+                                {% if app.request.locale == 'bg' %}
+                                    <p><span class="description-box__accent">Логото</span> е като пръстовия отпечатък – по него разпознават кой е човекът, бизнесът и какво има да каже, предложи и остави на света.</p> 
+                                    <p>То е <span class="description-box__accent">визуалното начало</span> на всяка инициатива.</p>
+                                    <p>Все пак често се ражда и по средата, когато <span class="description-box__accent">идея</span> вече се е развила в конкретно начинание и намерила своето място на пазара, своите привърженици.</p>
+                                    <p>В който и етап да сте</p>
+                                    <p>С каквото и да се занимавате – предприемачество, работа на свободна практика, НПО проекти, личен бранд…</p>
+                                    <p class="description-box__accent">Няма да сгрешите, ако решите да си направите лого.</p>
+                                {% else %}
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                                    It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-hero__image" aria-hidden="true">
+                        <img src="{{ asset('images/cake_logo_design.svg') }}" alt="{{ ('portfolio.tags.logo_design')|trans }}">
+                    </div>
                 </div>
             </div>
         </section>
@@ -54,7 +55,7 @@
         {# Benefits section #}
         <section class="section section--muted">
             <div class="container">
-                <h2 class="section__title">{{ app.request.locale == 'bg' ? 'Предимства' : 'Benefits' }}</h2>
+                <h2 class="section__title">{{ app.request.locale == 'bg' ? 'Какво получавате от Snejyx:' : 'Benefits' }}</h2>
                 <div class="benefits-grid benefits-grid--single-column">
                     <article class="benefit-card">
                         <i class="fa-solid fa-wand-sparkles"></i>
