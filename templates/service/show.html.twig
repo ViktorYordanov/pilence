@@ -56,33 +56,31 @@
         <section class="section section--muted">
             <div class="container">
                 <h2 class="section__title">{{ app.request.locale == 'bg' ? 'Какво получавате от Snejyx:' : 'Benefits' }}</h2>
+                <div class="benefit-pretext">
+                    <div>Обстоен <span class="benefit-highlight">разговор-изследване</span>, за да „изскочат“ вашите цели, замисъл,</div>
+                    <div>перспективи и се изчистят колебания, неясноти. Лого, което:</div>
+                </div>
+
                 <div class="benefits-grid benefits-grid--single-column">
                     <article class="benefit-card">
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
-                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Професионално' : 'Professional' }}</span>
-                            {{ app.request.locale == 'bg' ? 'Висок стандарт на качество във всеки детайл' : 'High quality standards in every detail' }}
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Отразява същността' : 'Professional' }}</span>
+                            {{ app.request.locale == 'bg' ? 'на вас и бизнеса ви и предава недвусмислени послания.' : 'High quality standards in every detail' }}
                         </p>
                     </article>
                     <article class="benefit-card">
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
-                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Персонализирано' : 'Personalized' }}</span>
-                            {{ app.request.locale == 'bg' ? 'Приспособено к вашите специфични нужди' : 'Tailored to your specific needs' }}
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Отделя от добре познатото' : 'Personalized' }}</span>
+                            {{ app.request.locale == 'bg' ? 'и сигурно работещото, без преиграване с нашумели подходи и трикове.' : 'Tailored to your specific needs' }}
                         </p>
                     </article>
                     <article class="benefit-card">
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
-                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Бързо' : 'Fast' }}</span>
-                            {{ app.request.locale == 'bg' ? 'Ефективен процес с бързи резултати' : 'Efficient process with quick results' }}
-                        </p>
-                    </article>
-                    <article class="benefit-card">
-                        <i class="fa-solid fa-wand-sparkles"></i>
-                        <p class="benefit-card__text">
-                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Поддръжка' : 'Support' }}</span>
-                            {{ app.request.locale == 'bg' ? 'Непрекъсната поддръжка след доставката' : 'Ongoing support after delivery' }}
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Постила сигурна и ясна' : 'Fast' }}</span>
+                            {{ app.request.locale == 'bg' ? 'пътека за създаването на нови визуални проекти – опаковки, изображения за социалните мрежи, банери, видео. ' : 'Efficient process with quick results' }}
                         </p>
                     </article>
                 </div>

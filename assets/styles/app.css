@@ -75,6 +75,36 @@
     unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 
+/* Gatchina — Custom serif font. Regular, italic, bold, and bold italic. */
+@font-face {
+    font-family: "Gatchina";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/Gatchina-Regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Gatchina";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/Gatchina-Regular-Italic.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Gatchina";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/Gatchina-Bold.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Gatchina";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/Gatchina-Bold-Italic.ttf") format("truetype");
+}
+
 :root {
     color-scheme: dark;
 
@@ -105,7 +135,8 @@
 
     /* Typography — Manrope for body/UI, EB Garamond as an optional display serif */
     --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    --font-display: "EB Garamond", Georgia, "Times New Roman", serif;
+    /* --font-display: "EB Garamond", Georgia, "Times New Roman", serif; */
+    --font-display: "Gatchina", serif;
 
     --header-height: 80px;
     --container: 1080px;
@@ -209,7 +240,7 @@ button:focus-visible {
 .brand__logo {
     display: block;
     width: auto;
-    height: 40px;
+    height: 50px;
 }
 
 .site-header__inner .site-nav ul {
@@ -1051,6 +1082,15 @@ a.lang-switch__item:focus-visible {
 }
 
 /* Benefits grid */
+.benefit-pretext  {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+.benefit-pretext .benefit-highlight {
+    color: var(--color-yellow);
+    font-weight: 700;
+}
+
 .benefits-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -1086,14 +1126,14 @@ a.lang-switch__item:focus-visible {
 }
 
 .benefit-card__title {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     font-weight: 700;
     color: var(--color-accent);
 }
 
 .benefit-card__text {
+    font-size: 1.2rem;
     margin: 0;
-    font-size: 0.95rem;
     color: var(--color-muted);
 }
 
