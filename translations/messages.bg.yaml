@@ -13,7 +13,7 @@ language:
     label: Език
 
 home:
-    page_title: 'Pilence — Начало'
+    page_title: 'Snejyx — Начало'
 
 hero:
     title: Дизайн, който не шепне. <br>Достоен за крале и магьосници
@@ -24,7 +24,7 @@ hero:
 portfolio:
     title: Портфолио
     lead: Подбор от неща, които съм изградил.
-    page_title: 'Pilence — Портфолио'
+    page_title: 'Snejyx — Портфолио'
     empty: Няма проекти за избраните филтри.
     filter:
         aria: Филтриране по категория
@@ -73,7 +73,7 @@ about:
         движи работата ви. Тази секция е запазено място, готово за вашите думи.
 
 footer:
-    copyright: '© %year% Pilence. Всички права запазени.'
+    copyright: '© %year% Snejyx. Всички права запазени.'
 
 login:
     page_title: Вход
@@ -86,9 +86,9 @@ login:
 
 admin:
     dashboard:
-        title: Pilence Администрация
+        title: Snejyx Администрация
         welcome: 'Добре дошли, %user%'
-        intro: Това е администраторският панел на Pilence.
+        intro: Това е администраторският панел на Snejyx.
         hint: >-
             Секциите със съдържание ще се появят в лявото меню, докато създавате
             техните ентитети и CRUD контролери.

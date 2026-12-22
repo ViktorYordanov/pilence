@@ -558,6 +558,11 @@ a.lang-switch__item:focus-visible {
     background-color: var(--color-bg-muted);
 }
 
+/* For a page's first section: main sits behind the sticky header */
+.section--below-header {
+    padding-top: calc(var(--header-height) + 1.5rem);
+}
+
 .section__title {
     margin: 0 0 1.5rem;
     font-family: var(--font-display);

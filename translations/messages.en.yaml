@@ -13,7 +13,7 @@ language:
     label: Language
 
 home:
-    page_title: 'Pilence — Home'
+    page_title: 'Snejyx — Home'
 
 hero:
     title: Design that doesn't whisper. <br>Worthy of kings and wizards
@@ -24,7 +24,7 @@ hero:
 portfolio:
     title: Portfolio
     lead: A selection of things I've built.
-    page_title: 'Pilence — Portfolio'
+    page_title: 'Snejyx — Portfolio'
     empty: No projects match the selected filters.
     filter:
         aria: Filter by category
@@ -73,7 +73,7 @@ about:
         drives your work. This section is a placeholder ready for your own words.
 
 footer:
-    copyright: '© %year% Pilence. All rights reserved.'
+    copyright: '© %year% Snejyx. All rights reserved.'
 
 login:
     page_title: Log in
@@ -86,9 +86,9 @@ login:
 
 admin:
     dashboard:
-        title: Pilence Admin
+        title: Snejyx Admin
         welcome: 'Welcome, %user%'
-        intro: This is the Pilence admin panel.
+        intro: This is the Snejyx admin panel.
         hint: >-
             Content sections will appear in the left-hand menu as you create their
             entities and CRUD controllers.
