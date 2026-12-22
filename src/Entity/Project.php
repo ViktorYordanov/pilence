@@ -56,6 +56,8 @@ class Project
      */
     #[ORM\ManyToMany(targetEntity: Tool::class, inversedBy: 'projects')]
     #[ORM\JoinTable(name: 'project_tool')]
+    #[ORM\JoinColumn(name: 'project_id', referencedColumnName: 'id', onDelete: 'CASCADE')]
+    #[ORM\InverseJoinColumn(name: 'tool_id', referencedColumnName: 'id', onDelete: 'CASCADE')]
     private Collection $tools;
 
     /**

@@ -3,6 +3,7 @@
 namespace App\Form\Type;
 
 use App\Entity\Project;
+use App\EventListener\ProjectCoverImageUploadListener;
 use App\Service\ProjectImageFileService;
 use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Extension\Core\Type\FileType;
@@ -41,17 +42,12 @@ class ProjectCoverImageType extends AbstractType
             return;
         }
 
-        // Defer the actual file save to post-persist listener
-        // Store the file temporarily on the project
-        if (!$project->getId()) {
-            // For new projects, store temporarily - post-persist will handle it
-            $reflection = new \ReflectionClass($project);
-            $property = $reflection->getProperty('coverImageUpload');
-            $property->setAccessible(true);
-            $property->setValue($project, $uploadedFile);
-        } else {
-            // For existing projects, save immediately
+        // For existing projects, save immediately
+        if ($project->getId()) {
             $this->saveCoverImage($project, $uploadedFile);
+        } else {
+            // For new projects, defer to post-persist listener
+            ProjectCoverImageUploadListener::setPendingUpload($project, $uploadedFile);
         }
     }
 

@@ -1290,6 +1290,7 @@ a.lang-switch__item:focus-visible {
 /* ---------- Project Detail Page ---------- */
 .container--project {
     max-width: 100%;
+    margin-top: var(--header-height);
 }
 
 .project__back-link {
