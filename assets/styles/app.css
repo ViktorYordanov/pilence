@@ -641,7 +641,7 @@ a.lang-switch__item:focus-visible {
 }
 .footer-column a,
 .footer-column a:visited {
-    color: var(--color-muted);
+    color: var(--color-text);
     text-decoration: none;
 }
 .footer-column a:hover,
@@ -1063,7 +1063,7 @@ a.lang-switch__item:focus-visible {
 .description-box {
     padding: 0 1.5rem;
     background-color: var(--color-surface);
-    border: 1px solid var(--color-yellow);
+    border: 1px solid var(--color-line);
     border-radius: var(--radius);
     box-shadow: var(--shadow);
     transition: transform .2s ease, border-color .2s ease;
@@ -1149,7 +1149,7 @@ a.lang-switch__item:focus-visible {
     position: relative;
     display: flex;
     flex-direction: column;
-    padding: 2rem;
+    padding: 1.5rem;
     background-color: var(--color-surface);
     border: 1px solid var(--color-line);
     border-radius: var(--radius);
@@ -1178,8 +1178,9 @@ a.lang-switch__item:focus-visible {
     left: 50%;
     transform: translateX(-50%);
     padding: .35rem .75rem;
-    background-color: var(--color-accent);
-    color: #fff;
+    border: 1px solid var(--color-accent);
+    background-color: var(--color-bg);
+    color: var(--color-yellow);
     font-size: .75rem;
     font-weight: 700;
     border-radius: 999px;
@@ -1207,12 +1208,19 @@ a.lang-switch__item:focus-visible {
     font-size: 0.95rem;
     border-bottom: 1px solid var(--color-line);
 }
+.package-card__details li.highlight {
+    color: var(--color-yellow);
+}
 
 .package-card__details li:last-child {
     border-bottom: none;
 }
+.package-card__details-bold {
+    color: var(--color-text);
+}
 
 .package-card__price {
+    font-family: var(--font-display);
     margin-top: 1.5rem;
     padding-top: 1.5rem;
     border-top: 2px solid var(--color-accent);
@@ -1220,6 +1228,39 @@ a.lang-switch__item:focus-visible {
     font-weight: 700;
     color: var(--color-accent);
     text-align: center;
+    position: relative;
+}
+.package-card__price::before {
+    content: "€";
+    position: absolute;
+    top: 50%;
+    transform: translate(-20px, -25%);
+    z-index: 1;
+}
+
+.service-button-container {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+.service-button-container .order-button {
+    display: inline-block;
+    padding: 0.2rem 0.8rem;
+    border: 1px solid var(--color-accent);
+    border-radius: 25px;
+    background-color: var(--color-accent);
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+}
+.service-button-container .order-button:hover,
+.service-button-container .order-button:focus-visible {
+    color: var(--color-accent);
+    background-color: transparent;
+    border-color: var(--color-accent);
 }
 
 /* Responsive adjustments */

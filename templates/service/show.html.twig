@@ -57,8 +57,9 @@
             <div class="container">
                 <h2 class="section__title">{{ app.request.locale == 'bg' ? 'Какво получавате от Snejyx:' : 'Benefits' }}</h2>
                 <div class="benefit-pretext">
-                    <div>Обстоен <span class="benefit-highlight">разговор-изследване</span>, за да „изскочат“ вашите цели, замисъл,</div>
-                    <div>перспективи и се изчистят колебания, неясноти. Лого, което:</div>
+                    <div>Обстоен <span class="benefit-highlight">разговор-изследване</span>, за да „изскочат“ вашите цели, замисъл, перспективи</div>
+                    <div>и се изчистят колебания или неясноти. Силен образ и визуален език, който продължава</div>
+                    <div>да работи за вас дълго, след като логото е готово. <span class="benefit-highlight">Лого</span>, което:</div>
                 </div>
 
                 <div class="benefits-grid benefits-grid--single-column">
@@ -90,41 +91,66 @@
         {# Package deals section #}
         <section class="section">
             <div class="container">
-                <h2 class="section__title">{{ app.request.locale == 'bg' ? 'Пакети' : 'Packages' }}</h2>
+                <h2 class="section__title">{{ app.request.locale == 'bg' ? 'Пакетни предложения' : 'Packages' }}</h2>
                 <div class="packages-grid">
                     {# Package 1 #}
                     <article class="package-card">
-                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Стартер' : 'Starter' }}</h3>
+                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Векторизиране на лого' : 'Starter' }}</h3>
                         <ul class="package-card__details">
-                            <li>{{ app.request.locale == 'bg' ? 'Срок на доставка' : 'Deadline' }}: 14 дни / days</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Брой корекции' : 'Corrections' }}: 2</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: PNG, JPEG</li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Ръчно прерисуване' : 'Deadline' }}</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">1</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Цветни варианти' : 'End Files' }}: <span class="package-card__details-bold">2</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">2</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Цветови профили' : 'End Files' }}: <span class="package-card__details-bold">CMYK и RGB</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: <span class="package-card__details-bold">AI, PNG, SVG, JPEG</span></li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'PDF на кратко ръководство' : 'End Files' }}<span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 1 работен ден след 50% авансово плащане</span></li>
+                            <li>{{ app.request.locale == 'bg' ? '* Получавате файловете на избрания финализиран вариант' : 'End Files' }}</li>
                         </ul>
-                        <div class="package-card__price">$299</div>
+                        <div class="package-card__price">50-100</div>
                     </article>
 
                     {# Package 2 #}
                     <article class="package-card package-card--featured">
                         <div class="package-card__badge">{{ app.request.locale == 'bg' ? 'Популярно' : 'Popular' }}</div>
-                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Професионално' : 'Professional' }}</h3>
+                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Дизайн на лого Mини' : 'Professional' }}</h3>
                         <ul class="package-card__details">
-                            <li>{{ app.request.locale == 'bg' ? 'Срок на доставка' : 'Deadline' }}: 7 дни / days</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Брой корекции' : 'Corrections' }}: 5</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: PNG, JPEG, SVG, PDF</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">1</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Цветни варианти' : 'End Files' }}: <span class="package-card__details-bold">3</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">3</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Цветови профили' : 'End Files' }}: <span class="package-card__details-bold">CMYK и RGB</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: <span class="package-card__details-bold">AI, PNG, SVG, JPEG</span></li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'PDF на кратко ръководство' : 'End Files' }}<span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 3 работен ден след 50% авансово плащане</span></li>
+                            <li>{{ app.request.locale == 'bg' ? '* Получавате файловете на избрания финализиран вариант' : 'End Files' }}</li>
                         </ul>
-                        <div class="package-card__price">$599</div>
+                        <div class="package-card__price">150</div>
                     </article>
 
                     {# Package 3 #}
                     <article class="package-card">
-                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Премиум' : 'Premium' }}</h3>
+                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Дизайн на лого Макси' : 'Premium' }}</h3>
                         <ul class="package-card__details">
-                            <li>{{ app.request.locale == 'bg' ? 'Срок на доставка' : 'Deadline' }}: 3 дни / days</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Брой корекции' : 'Corrections' }}: Неограничени / Unlimited</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: Всички формати / All formats</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">3</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Цветни варианти' : 'End Files' }}: <span class="package-card__details-bold">3</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">3</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Цветови профили' : 'End Files' }}: <span class="package-card__details-bold">CMYK и RGB</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: <span class="package-card__details-bold">AI, PNG, SVG, JPEG</span></li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'PDF на кратко ръководство' : 'End Files' }}<span></li>
+                            <li class="highlight">{{ app.request.locale == 'bg' ? 'Бонус: Дизайн на двустранна визитка' : 'End Files' }}</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 5 работен ден след 50% авансово плащане</span></li>
+                            <li>{{ app.request.locale == 'bg' ? '* Получавате файловете на избрания финализиран вариант' : 'End Files' }}</li>
                         </ul>
-                        <div class="package-card__price">$999</div>
+                        <div class="package-card__price">280</div>
                     </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="service-button-container">
+                    <a href="#" class="order-button">{{ app.request.locale == 'bg' ? 'Искам Лого' : 'I want a Logo' }}</a>
                 </div>
             </div>
         </section>
