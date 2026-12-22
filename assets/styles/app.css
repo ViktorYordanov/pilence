@@ -1556,3 +1556,41 @@ a.lang-switch__item:focus-visible {
         padding: 0;
     }
 }
+
+/* ---------- Phone layout fixes ----------
+   Kept at the end so these override the two-column rules above. */
+@media (max-width: 767px) {
+    .home-about-me-wrapper {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .home-about-me--image,
+    .home-about-me--image img,
+    .hero__scene {
+        max-width: 100%;
+    }
+
+    /* Hero grows with its text; the illustration sits below it instead of on top */
+    .hero {
+        height: auto;
+        padding: calc(var(--header-height) + 1.5rem) 0 60vw;
+        background-attachment: scroll;
+    }
+
+    .hero .hero__moon {
+        top: auto;
+        bottom: 32vw;
+        width: 80px;
+        height: 80px;
+    }
+
+    .hero .hero__scene {
+        top: auto;
+        bottom: 0;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
