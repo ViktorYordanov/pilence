@@ -3,10 +3,12 @@
 namespace App\Controller\Admin;
 
 use App\Entity\ProjectImage;
+use App\Form\Type\ProjectImageFileType;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
 use EasyCorp\Bundle\EasyAdminBundle\Controller\AbstractCrudController;
 use EasyCorp\Bundle\EasyAdminBundle\Field\AssociationField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\BooleanField;
+use EasyCorp\Bundle\EasyAdminBundle\Field\Field;
 use EasyCorp\Bundle\EasyAdminBundle\Field\IntegerField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\TextField;
 
@@ -34,9 +36,10 @@ class ProjectImageCrudController extends AbstractCrudController
             ->setLabel('admin.project_image.project')
             ->setRequired(true);
 
-        yield TextField::new('imagePath')
-            ->setLabel('admin.project_image.image_path')
-            ->setHelp('admin.project_image.image_path_help');
+        yield Field::new('imageFile', 'admin.project_image.image_path')
+            ->setFormType(ProjectImageFileType::class)
+            ->setHelp('admin.project_image.image_path_help')
+            ->hideOnIndex();
 
         yield TextField::new('titleBg')
             ->setLabel('admin.project_image.title_bg')
