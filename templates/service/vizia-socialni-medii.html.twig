@@ -1,0 +1,166 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}
+    {% if app.request.locale == 'bg' %}
+        {{ service.title_bg }} - Услуга
+    {% else %}
+        {{ service.title_en }} - Service
+    {% endif %}
+{% endblock %}
+
+{% block body %}
+    {{ include('_partials/_header.html.twig', {active: 'services'}) }}
+
+    <main>
+        <section class="section service-section-title">
+            <div class="container container--narrow">
+                <h1 class="service-hero__title">
+                    {% if app.request.locale == 'bg' %}
+                        Визии за социални медии – играят с текста и печелят дигиталната битка
+                    {% else %}
+                        {{ service.title_en }}
+                    {% endif %}
+                </h1>
+            </div>
+        </section>
+
+        {# Hero section with title and subtitle on the left, image on the right #}
+        <section class="section service-hero">
+            <div class="container">
+                <div class="service-hero__wrapper">
+                    <div class="service-hero__content">
+                        <div class="description-box">
+                            <div class="description-box__text">
+                                {% if app.request.locale == 'bg' %}
+                                    <p>Вниманието в дигиталния свят е кратко като живота на падаща звезда.</p>
+                                    <p>Конкуренцията за него е безмилостна, защото всякакви причудливи същества и истории се борят за своите минутки слава на сцената.</p>
+                                    <p>Затова успехът в социалните мрежи е подчинен на един закон, неподвластен на времето:</p>
+                                    <p>Текстът и визията са „щастливо бракосъчетани“.</p>
+                                    <p>По какво се познава?</p>
+                                    <p>Текстът живее във визията и визията живее в текста.</p>
+                                    <p>Те си подават топката като в перфектния волейболен отбор, където всеки си знае ролята и подкрепя другите до края на играта.</p>
+                                    <p>Резултатът:</p>
+                                    <ul>
+                                        <li>Аудиторията не се чуди за траекторията на топката, стратегията, а разбира ясно играта и нейното послание.</li>
+                                        <li>Знае след края на играта какво да направи, къде да отиде и няма съмнения за решението си.</li>
+                                    </ul>
+                                    <p>Това е играта, наречена „Да убеждаваш и печелиш с финес“.</p>
+                                    <p>Не отлагайте този стратегически брак за утре. </p>
+                                    <p>Спечелете играта днес в социалните мрежи с визии от Snejyx.</p>
+                                {% else %}
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                                    It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-hero__image" aria-hidden="true">
+                        <img src="{{ asset('images/cake_social_media.svg') }}" alt="{{ ('portfolio.tags.social_media')|trans }}">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        {# Benefits section #}
+        <section class="section section--muted">
+            <div class="container">
+                <h2 class="section__title">{{ app.request.locale == 'bg' ? 'Какво получавате от Snejyx:' : 'Benefits' }}</h2>
+                <div class="benefits-grid benefits-grid--single-column">
+                    <article class="benefit-card">
+                        <i class="fa-solid fa-wand-sparkles"></i>
+                        <p class="benefit-card__text">
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Визии с дългосрочен замисъл.' : 'Professional' }}</span>
+                            {{ app.request.locale == 'bg' ? 'Изображения за постове, реклами, събития, карусели, корици за профили и бизнес страници, аватари, thumbnail за видео, шаблони за сторита и рийлсове.
+Съобразени са със спецификата на всяка от социалните медии, задачите на кампанията, посланията и хората, до които искате да стигнете. 
+И все пак „пеят една визуална песен“ макар и с вариации, така че хората разпознават човека, бизнеса и марката зад тях.' : 'High quality standards in every detail' }}
+                        </p>
+                    </article>
+                    <article class="benefit-card">
+                        <i class="fa-solid fa-wand-sparkles"></i>
+                        <p class="benefit-card__text">
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Подсилено дигитално присъствие и привличане на клиенти.' : 'Personalized' }}</span>
+                            {{ app.request.locale == 'bg' ? 'Публикациите и рекламите със открояваща се визия (изключено е ИИ творчеството) предават идеите, ценностите и настроенията по-бързо, дърпат повече емоционални нишки.
+Карат хората да действат: коментират, отварят линкове, купуват, препоръчват.' : 'Tailored to your specific needs' }}
+                        </p>
+                    </article>
+                    <article class="benefit-card">
+                        <i class="fa-solid fa-wand-sparkles"></i>
+                        <p class="benefit-card__text">
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Спестено време и пари.' : 'Fast' }}</span>
+                            {{ app.request.locale == 'bg' ? 'С шаблоните и ясната визуална концепция може да:
+Стартирате по-лесно и по-бързо нови кампании.
+Влезете уверено в нова група, платформа.
+Анонсирате продукти, услуги, събития, партньорства.
+Разкажете завладяващо за вашия крайъгълен камък – нов етап, постижение.' : 'Efficient process with quick results' }}
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        {# Package deals section #}
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">{{ app.request.locale == 'bg' ? 'Пакетни предложения' : 'Packages' }}</h2>
+                <div class="packages-grid">
+                    {# Package 1 #}
+                    <article class="package-card">
+                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Банер' : 'Starter' }}</h3>
+                        <ul class="package-card__details">
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">1</span</li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Следване на бранд идентичността' : 'Deadline' }}</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Размери' : 'Corrections' }}: <span class="package-card__details-bold">1 по избот</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">2</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: <span class="package-card__details-bold">PNG, JPEG</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 1 работен ден след 50% авансово плащане</span></li>
+                            <li>{{ app.request.locale == 'bg' ? '* Получавате файловете на избрания финализиран вариант' : 'End Files' }}</li>
+                        </ul>
+                        <div class="package-card__price">25</div>
+                    </article>
+
+                    {# Package 2 #}
+                    <article class="package-card package-card--featured">
+                        <div class="package-card__badge">{{ app.request.locale == 'bg' ? 'Популярно' : 'Popular' }}</div>
+                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Банер 3 размера' : 'Professional' }}</h3>
+                        <ul class="package-card__details">
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">1</span</li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Следване на бранд идентичността' : 'Deadline' }}</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Размери' : 'Corrections' }}: <span class="package-card__details-bold">3 по избот</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">2</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: <span class="package-card__details-bold">:PNG, JPEG</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 1 работен ден след 50% авансово плащане</span></li>
+                            <li>{{ app.request.locale == 'bg' ? '* Получавате файловете на избрания финализиран вариант' : 'End Files' }}</li>
+                        </ul>
+                        <div class="package-card__price">45</div>
+                    </article>
+
+                    {# Package 3 #}
+                    <article class="package-card">
+                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Банери Бъндъл' : 'Premium' }}</h3>
+                        <ul class="package-card__details">
+                            <li>{{ app.request.locale == 'bg' ? 'Банери' : 'Corrections' }}: <span class="package-card__details-bold">5</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">1 на банер</span</li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Следване на бранд идентичността' : 'Deadline' }}</span></li>
+                             <li>{{ app.request.locale == 'bg' ? 'Размери' : 'Corrections' }}: <span class="package-card__details-bold">1 по избот</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">2</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: <span class="package-card__details-bold">:PNG, JPEG</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 3 работни дни след 50% авансово плащане</span></li>
+                            <li>{{ app.request.locale == 'bg' ? '* Получавате файловете на избрания финализиран вариант' : 'End Files' }}</li>
+                        </ul>
+                        <div class="package-card__price">100</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="service-button-container">
+                    <a href="#" class="order-button">{{ app.request.locale == 'bg' ? 'Играйте със силна визия' : 'I want a Logo' }}</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    {{ include('_partials/_footer.html.twig') }}
+{% endblock %}
