@@ -17,6 +17,26 @@ export default class extends Controller {
         this.#syncAria(false);
     }
 
+    closeOnEscape() {
+        if (this.element.classList.contains('is-open')) {
+            this.close();
+            this.buttonTarget.focus();
+        }
+    }
+
+    closeOnOutsideClick(event) {
+        if (!this.element.contains(event.target)) {
+            this.close();
+        }
+    }
+
+    // Keep in sync with the max-width: 767px breakpoint in app.css.
+    closeOnDesktop() {
+        if (window.matchMedia('(min-width: 768px)').matches) {
+            this.close();
+        }
+    }
+
     // Close the menu after a nav link is tapped (mobile).
     menuTargetConnected(menu) {
         menu.addEventListener('click', (event) => {

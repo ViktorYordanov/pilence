@@ -676,38 +676,69 @@ a.lang-switch__item:focus-visible {
         display: flex;
     }
 
+    /* Burger turns into a close (X) icon while the menu is open */
+    .site-header.is-open .nav-toggle span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+    .site-header.is-open .nav-toggle span:nth-child(2) {
+        opacity: 0;
+    }
+    .site-header.is-open .nav-toggle span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Panel drops down from the header and scrolls if taller than the screen */
     .site-nav {
         display: block;
         position: absolute;
-        top: var(--header-height);
-        left: 0;
-        right: 0;
+        top: 100%;
+        left: -1px;
+        right: -1px;
+        max-height: calc(100vh - var(--header-height) - 1rem);
+        max-height: calc(100dvh - var(--header-height) - 1rem);
+        overflow-y: auto;
+        overscroll-behavior: contain;
         background-color: var(--color-header);
+        border: 1px solid var(--color-accent);
+        border-top: 0;
+        border-radius: 0 0 25px 25px;
         box-shadow: var(--shadow);
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height .25s ease;
+        /* hidden (not just transparent) so closed links can't be tabbed to */
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-8px);
+        transition: opacity .2s ease, transform .2s ease, visibility .2s;
     }
 
-    .lang-switch {
-        padding: .5rem 1rem 1rem;
-        border-left: 0;
-        border-top: 1px solid var(--color-line-strong);
+    .site-header.is-open {
+        border-radius: 0;
     }
 
     .site-header.is-open .site-nav {
-        max-height: 60vh;
+        visibility: visible;
+        opacity: 1;
+        transform: none;
     }
 
-    .site-nav ul {
+    .site-header__inner .site-nav ul {
         flex-direction: column;
         align-items: stretch;
-        padding: .5rem 1rem 1rem;
+        padding: .5rem 1rem;
         gap: .25rem;
     }
 
     .site-nav a {
         padding: .75rem 1rem;
+    }
+
+    .lang-switch {
+        padding: .75rem 1rem 1rem;
+        border-left: 0;
+        border-top: 1px solid var(--color-line-strong);
+    }
+
+    .lang-switch a {
+        padding: .4rem 1rem;
     }
 
     /* On mobile the dropdown is a static, indented nested list (no hover) */
