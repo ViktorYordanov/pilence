@@ -32,21 +32,15 @@
                         <div class="description-box">
                             <div class="description-box__text">
                                 {% if app.request.locale == 'bg' %}
-                                    <p>Вниманието в дигиталния свят е кратко като живота на падаща звезда.</p>
-                                    <p>Конкуренцията за него е безмилостна, защото всякакви причудливи същества и истории се борят за своите минутки слава на сцената.</p>
-                                    <p>Затова успехът в социалните мрежи е подчинен на един закон, неподвластен на времето:</p>
-                                    <p>Текстът и визията са „щастливо бракосъчетани“.</p>
-                                    <p>По какво се познава?</p>
-                                    <p>Текстът живее във визията и визията живее в текста.</p>
+                                    <p>Вниманието в дигиталния свят е кратко като живота на <span class="description-box__accent">падаща звезда</span>. Конкуренцията за него е безмилостна, защото всякакви причудливи същества и истории се борят за своите минутки слава на сцената.</p>
+                                    <p><span class="description-box__accent">Текстът живее във визията и визията живее в текста.</span></p>
                                     <p>Те си подават топката като в перфектния волейболен отбор, където всеки си знае ролята и подкрепя другите до края на играта.</p>
                                     <p>Резултатът:</p>
                                     <ul>
-                                        <li>Аудиторията не се чуди за траекторията на топката, стратегията, а разбира ясно играта и нейното послание.</li>
+                                        <li><span class="description-box__accent">Аудиторията</span> не се чуди за траекторията на топката, стратегията, а разбира ясно играта и нейното послание.</li>
                                         <li>Знае след края на играта какво да направи, къде да отиде и няма съмнения за решението си.</li>
                                     </ul>
-                                    <p>Това е играта, наречена „Да убеждаваш и печелиш с финес“.</p>
-                                    <p>Не отлагайте този стратегически брак за утре. </p>
-                                    <p>Спечелете играта днес в социалните мрежи с визии от Snejyx.</p>
+                                    <p><span class="description-box__accent">Това е играта, наречена „Да убеждаваш и печелиш с финес“.</span></p>
                                 {% else %}
                                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
                                     It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
@@ -70,7 +64,7 @@
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
                             <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Визии с дългосрочен замисъл.' : 'Professional' }}</span>
-                            {{ app.request.locale == 'bg' ? 'Изображения за постове, реклами, събития, карусели, корици за профили и бизнес страници, аватари, thumbnail за видео, шаблони за сторита и рийлсове.
+                            {{ app.request.locale == 'bg' ? 'Банери за постове, реклами, карусели, корици за профили и бизнес страници, thumbnail и други.
 Съобразени са със спецификата на всяка от социалните медии, задачите на кампанията, посланията и хората, до които искате да стигнете. 
 И все пак „пеят една визуална песен“ макар и с вариации, така че хората разпознават човека, бизнеса и марката зад тях.' : 'High quality standards in every detail' }}
                         </p>
@@ -79,7 +73,7 @@
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
                             <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Подсилено дигитално присъствие и привличане на клиенти.' : 'Personalized' }}</span>
-                            {{ app.request.locale == 'bg' ? 'Публикациите и рекламите със открояваща се визия (изключено е ИИ творчеството) предават идеите, ценностите и настроенията по-бързо, дърпат повече емоционални нишки.
+                            {{ app.request.locale == 'bg' ? 'Публикациите и рекламите с открояваща се визия предават идеите, ценностите и настроенията по-бързо, дърпат повече емоционални нишки.
 Карат хората да действат: коментират, отварят линкове, купуват, препоръчват.' : 'Tailored to your specific needs' }}
                         </p>
                     </article>
@@ -119,8 +113,7 @@
                     </article>
 
                     {# Package 2 #}
-                    <article class="package-card package-card--featured">
-                        <div class="package-card__badge">{{ app.request.locale == 'bg' ? 'Популярно' : 'Popular' }}</div>
+                    <article class="package-card">
                         <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Банер 3 размера' : 'Professional' }}</h3>
                         <ul class="package-card__details">
                             <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">1</span</li>
@@ -135,7 +128,8 @@
                     </article>
 
                     {# Package 3 #}
-                    <article class="package-card">
+                    <article class="package-card package-card--featured">
+                        <div class="package-card__badge">{{ app.request.locale == 'bg' ? 'Популярно' : 'Popular' }}</div>
                         <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Банери Бъндъл' : 'Premium' }}</h3>
                         <ul class="package-card__details">
                             <li>{{ app.request.locale == 'bg' ? 'Банери' : 'Corrections' }}: <span class="package-card__details-bold">5</span</li>

@@ -34,17 +34,10 @@
                                 {% if app.request.locale == 'bg' %}
                                     <p>Хиляди години природни катаклизми, икономически промени, технологични революции, културни превключвания и <span class="description-box__accent">еволюция на човека</span>… Дали?</p>
                                     <p>Вгледаме ли се в най-близките ни хора, в непосредствената среда, ще открием, че има неща, останали недокоснати от времето.</p>
-                                    <p><span class="description-box__accent">Едно от тях е историята. Хората продължават да се вълнуват от истории.</span></p>
-                                    <p>Искате да привлечете вниманието на непознат? Разкажете му история.</p>
-                                    <p>Искате той да остане по-дълго и да говорите с него? Разкажете я по интригуващ начин и не пестете емоцията.</p>
-                                    <p>Мечтаете историята и вие да бъдете запомнени?</p>
-                                    <p>Впрегнете умно ресурса на думите.</p>
-                                    <p><span class="description-box__accent">Атакувайте стратегически визуалните сетива с… илюстрации, защото:</span></p>
-                                    <ul>
-                                        <li>Няма човек, който да не се усмихне на един шашав образ с накривена шапка. Или да не се размечтае за рая при вида на красиви цветя, животни – аха да проговорят с човешки глас.</li>
-                                        <li>Няма човек, който да не обича чувството на малкото дете, което разлиства цветна книжка с прелестни картинки, палещи въображението.</li>
-                                    </ul>
-                                    <p><span class="description-box__accent">Нека силата на илюстрациите бъде с вас!</span></p>
+                                    <p><span class="description-box__accent">Едно от тях е историята</span>.</p>
+                                    <p>Хората продължават да се вълнуват от истории. Искате да привлечете вниманието на непознат? Разкажете му история.</p>
+                                    <p>Разкажете я със страст, сякаш всеки момент образите ще избухнат върху белия лист.</p>
+                                    <p><span class="description-box__accent">Атакувайте стратегически визуалните сетива с… илюстрации.</span></p>
                                 {% else %}
                                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
                                     It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
@@ -69,14 +62,7 @@
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
                             <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Дигитални илюстрации' : 'Professional' }}</span>
-                            {{ app.request.locale == 'bg' ? 'за книги (художествена и нехудожествена литература), продуктови опаковки, уебсайтове, ландинг страници, приложения, презентации, страници и профили за социалните мрежи, печатни материали.' : 'High quality standards in every detail' }}
-                        </p>
-                    </article>
-                    <article class="benefit-card">
-                        <i class="fa-solid fa-wand-sparkles"></i>
-                        <p class="benefit-card__text">
-                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? '' : 'Personalized' }}</span>
-                            {{ app.request.locale == 'bg' ? 'Иконки, аватари, илюстрации за бранд идентичност, за визии на рекламни кампании онлайн и офлайн' : 'Tailored to your specific needs' }}
+                            {{ app.request.locale == 'bg' ? 'за книги (художествена и нехудожествена литература), продуктови опаковки, уебсайтове, приложения, презентации, страници и профили за социалните мрежи, печатни материали.' : 'High quality standards in every detail' }}
                         </p>
                     </article>
                     <article class="benefit-card">
@@ -90,14 +76,14 @@
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
                             <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'По-лесна и ефективна комуникация' : 'Fast' }}</span>
-                            {{ app.request.locale == 'bg' ? 'на сложни идеи към потенциални клиенти, повишена ангажираност' : 'Efficient process with quick results' }}
+                            {{ app.request.locale == 'bg' ? 'на сложни идеи към потенциални клиенти, повишена ангажираност.' : 'Efficient process with quick results' }}
                         </p>
                     </article>
                     <article class="benefit-card">
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
                             <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'По-добро потребителско преживяване в дигиталните канали' : 'Fast' }}</span>
-                            {{ app.request.locale == 'bg' ? '– сайт, приложение и улеснена пътека до покупка, запитване' : 'Efficient process with quick results' }}
+                            {{ app.request.locale == 'bg' ? '– сайт, приложение и улеснена пътека до покупка, запитване.' : 'Efficient process with quick results' }}
                         </p>
                     </article>
                     <article class="benefit-card">

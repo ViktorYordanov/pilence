@@ -32,17 +32,13 @@
                         <div class="description-box">
                             <div class="description-box__text">
                                 {% if app.request.locale == 'bg' %}
-                                    <p>Най-голямото гробище в света е… технологичното. Десетки приложения на база AI, инструменти за продуктивност, решения за бизнеса и куп магически инструменти умират всеки ден.</p>
-                                    <p>Убити от бясната скорост на развитие на изкуствения интелект (все се ражда нещо по-ефективно и по-евтино).</p>
-                                    <p>Или просто от липсата на търсене на пазара.</p>
+                                    <p>Десетки приложения и куп магически инструменти умират всеки ден, убити от бясната скорост на развитие на изкуствения интелект или просто от липсата на търсене на пазара.</p>
                                     <p>Има обаче едно по-старо гробище и то е аналогово. </p>
                                     <p><span class="description-box__accent">Гробището на добрите, качествените продукти с… лоша опаковка.</span></p>
-                                    <p>Тя ги закопава в най-тъмния ъгъл, на най-долния рафт на дрогерията. </p>
-                                    <p>Прави ги невидими дори на хубаво място в супермаркета.</p>
-                                    <p>Днес продуктите живеят и в дигиталния свят. Там лошата опаковка движи ръката към хикса - хората затварят продуктовата страница на електронния магазин, рекламата в социалните мрежи, спират звука на видеото.</p>
-                                    <p>Никой стойностен и качествен продукт, в който са вложени сърце и душа, не заслужава да бъде запратен така в небитието. </p>
-                                    <p>Само заради непремислена, зле изработена опаковка!</p>
-                                    <p><span class="description-box__accent">Вашият също. Не падайте в този капан, поемете ръката за помощ на Snejyx.</span></p>
+                                    <p>Тя ги закопава в най-тъмния ъгъл, на най-долния рафт на дрогерията. Прави ги невидими дори на хубаво място в супермаркета.</p>
+                                    <p>Днес продуктите живеят и в <span class="description-box__accent">дигиталния свят</span>. Там лошата <span class="description-box__accent">опаковка</span> движи ръката към хикса.</p>
+                                    <p>Никой стойностен и <span class="description-box__accent">качествен продукт</span>, в който са вложени сърце и душа, не заслужава да бъде запратен така в небитието. </p>
+                                    <p><span class="description-box__accent">Вашият също. Не падайте в този капан.</span></p>
                                 {% else %}
                                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
                                     It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
@@ -67,7 +63,7 @@
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
                             <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Опаковка,' : 'Professional' }}</span>
-                            {{ app.request.locale == 'bg' ? 'която кара продукта да изпъкне и го свързва с хората' : 'High quality standards in every detail' }}
+                            {{ app.request.locale == 'bg' ? 'която кара продукта да изпъкне и го свързва с хората.' : 'High quality standards in every detail' }}
                         </p>
                     </article>
                     <article class="benefit-card">
@@ -90,13 +86,6 @@
                         <p class="benefit-card__text">
                             <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Ясна и убедителна комуникация.' : 'Fast' }}</span>
                             {{ app.request.locale == 'bg' ? 'Опаковката бързо казва на клиента какъв е продуктът, представя разбираемо и мотивиращо неговите предимства, ключова информация (съставки, начин на употреба).' : 'Efficient process with quick results' }}
-                        </p>
-                    </article>
-                    <article class="benefit-card">
-                        <i class="fa-solid fa-wand-sparkles"></i>
-                        <p class="benefit-card__text">
-                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? '' : 'Fast' }}</span>
-                            {{ app.request.locale == 'bg' ? 'Тя е в естествена интеграция с други рекламни материали, кампании в точката на продажба, дигиталното присъствие, активностите в социалните мрежи.' : 'Efficient process with quick results' }}
                         </p>
                     </article>
                 </div>
@@ -129,7 +118,7 @@
                         <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Етикети Серия' : 'Professional' }}</h3>
                         <ul class="package-card__details">
                             <li>{{ app.request.locale == 'bg' ? 'Брой етикети' : 'Corrections' }}: <span class="package-card__details-bold">3</span</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">2 на етикет</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">2 (по обща система)</span</li>
                             <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Следване на бранд идентичността' : 'Deadline' }}</span></li>
                             <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">2</span</li>
                             <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Предпечатна подготовка' : 'Deadline' }}</span></li>

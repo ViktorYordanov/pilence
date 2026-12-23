@@ -651,7 +651,7 @@ a.lang-switch__item:focus-visible {
 }
 .footer-column a:hover,
 .footer-column a:focus-visible {
-    color: var(--color-accent);
+    color: var(--color-blue);
 }
 .footer-column .contacts_button {
     display: inline-block;
@@ -1169,7 +1169,6 @@ a.lang-switch__item:focus-visible {
 
 .description-box__accent {
     color: var(--color-yellow);
-    font-weight: 800;
 }
 
 /* Benefits grid */
@@ -1179,7 +1178,6 @@ a.lang-switch__item:focus-visible {
 }
 .benefit-pretext .benefit-highlight {
     color: var(--color-yellow);
-    font-weight: 700;
 }
 
 .benefits-grid {
@@ -1217,13 +1215,12 @@ a.lang-switch__item:focus-visible {
 }
 
 .benefit-card__title {
-    font-size: 1.2rem;
-    font-weight: 700;
+    font-size: 1rem;
     color: var(--color-accent);
 }
 
 .benefit-card__text {
-    font-size: 1.2rem;
+    font-size: 1rem;
     margin: 0;
     color: var(--color-muted);
 }
@@ -1296,7 +1293,7 @@ a.lang-switch__item:focus-visible {
 .package-card__details li {
     padding: .6rem 0;
     color: var(--color-muted);
-    font-size: 0.95rem;
+    font-size: 1rem;
     border-bottom: 1px solid var(--color-line);
 }
 .package-card__details li.highlight {
