@@ -801,7 +801,7 @@ a.lang-switch__item:focus-visible {
 .home-about-me--content {
     padding: 0 1.5rem;
     background-color: var(--color-surface);
-    border: 1px solid var(--color-yellow);
+    border: 1px solid var(--color-blue);
     border-radius: var(--radius);
     box-shadow: var(--shadow);
     transition: transform .2s ease, border-color .2s ease;
@@ -813,6 +813,61 @@ a.lang-switch__item:focus-visible {
 .home-about-me--content:hover {
     transform: translateY(-3px);
     border-color: var(--color-line-strong);
+}
+
+/* Paint splash behind the portrait */
+/* Side by side, the text alone sets the row height and the photo scales to fit it */
+@media (min-width: 768px) {
+    .home-about-me--image {
+        position: relative;
+    }
+
+    .home-about-me--image .about-photo {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+    }
+}
+
+.about-photo {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin-inline: auto;
+}
+
+.about-photo__back {
+    transform-origin: 590px 830px;
+}
+
+.about-photo__back--bottom {
+    fill: var(--color-accent);
+    transform: rotate(7deg);
+}
+
+.about-photo__back--top {
+    fill: var(--color-blue);
+    transform: rotate(-6deg);
+}
+
+/* Hover: the two shapes turn a little further, in opposite directions */
+.about-photo__back {
+    transition: transform .5s ease;
+}
+
+.about-photo:hover .about-photo__back--bottom {
+    transform: rotate(13deg);
+}
+
+.about-photo:hover .about-photo__back--top {
+    transform: rotate(-12deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-photo__back {
+        transition: none;
+    }
 }
 
 .home-about-me__accent {
@@ -1570,7 +1625,6 @@ a.lang-switch__item:focus-visible {
     }
 
     .home-about-me--image,
-    .home-about-me--image img,
     .hero__scene {
         max-width: 100%;
     }

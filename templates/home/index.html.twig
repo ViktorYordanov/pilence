@@ -73,6 +73,16 @@
                         <p>За да ви „прочитат“ и разбират от пръв поглед клиентите.</p>
                     </div>
                     <div class="home-about-me--image">
+                        {# Paint splash: the photo clipped to an organic shape, with two coloured copies behind it. #}
+                        <svg class="about-photo" viewBox="100 160 980 1340" role="img" aria-label="Стойностно предложение">
+                            <defs>
+                                <path id="about-splash" d="M560 215C800 190 1010 360 990 590C975 760 1050 900 1000 1130C950 1370 760 1460 560 1440C340 1470 190 1330 205 1100C215 940 130 820 185 580C230 360 350 235 560 215Z"/>
+                                <clipPath id="about-splash-clip"><use href="#about-splash"/></clipPath>
+                            </defs>
+                            <use href="#about-splash" class="about-photo__back about-photo__back--bottom"/>
+                            <use href="#about-splash" class="about-photo__back about-photo__back--top"/>
+                            <image href="{{ asset('images/stoinostno.png') }}" width="1086" height="1448" clip-path="url(#about-splash-clip)"/>
+                        </svg>
                     </div>
                 </div>
                 <div class="home-cta-wrapper">
@@ -81,7 +91,7 @@
             </div>
         </section>
 
-        <section class="section">
+        <section class="section" style="display: none">
             <div class="container">
                 <h2 class="section__title">{{ 'about.title'|trans }}</h2>
                 <div class="home-process-steps-wrapper">
