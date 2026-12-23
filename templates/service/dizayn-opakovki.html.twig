@@ -16,7 +16,7 @@
             <div class="container container--narrow">
                 <h1 class="service-hero__title">
                     {% if app.request.locale == 'bg' %}
-                        Дизайн на лого, с което пишете вашата страница от историята
+                        Дизайн на опаковки, който продава вашите продукти с лекота
                     {% else %}
                         {{ service.title_en }}
                     {% endif %}
@@ -32,12 +32,17 @@
                         <div class="description-box">
                             <div class="description-box__text">
                                 {% if app.request.locale == 'bg' %}
-                                    <p><span class="description-box__accent">Логото</span> е като пръстовия отпечатък – по него разпознават кой е човекът, бизнесът и какво има да каже, предложи и остави на света.</p> 
-                                    <p>То е <span class="description-box__accent">визуалното начало</span> на всяка инициатива.</p>
-                                    <p>Все пак често се ражда и по средата, когато <span class="description-box__accent">идея</span> вече се е развила в конкретно начинание и намерила своето място на пазара, своите привърженици.</p>
-                                    <p>В който и етап да сте</p>
-                                    <p>С каквото и да се занимавате – предприемачество, работа на свободна практика, НПО проекти, личен бранд…</p>
-                                    <p class="description-box__accent">Няма да сгрешите, ако решите да си направите лого.</p>
+                                    <p>Най-голямото гробище в света е… технологичното. Десетки приложения на база AI, инструменти за продуктивност, решения за бизнеса и куп магически инструменти умират всеки ден.</p>
+                                    <p>Убити от бясната скорост на развитие на изкуствения интелект (все се ражда нещо по-ефективно и по-евтино).</p>
+                                    <p>Или просто от липсата на търсене на пазара.</p>
+                                    <p>Има обаче едно по-старо гробище и то е аналогово. </p>
+                                    <p><span class="description-box__accent">Гробището на добрите, качествените продукти с… лоша опаковка.</span></p>
+                                    <p>Тя ги закопава в най-тъмния ъгъл, на най-долния рафт на дрогерията. </p>
+                                    <p>Прави ги невидими дори на хубаво място в супермаркета.</p>
+                                    <p>Днес продуктите живеят и в дигиталния свят. Там лошата опаковка движи ръката към хикса - хората затварят продуктовата страница на електронния магазин, рекламата в социалните мрежи, спират звука на видеото.</p>
+                                    <p>Никой стойностен и качествен продукт, в който са вложени сърце и душа, не заслужава да бъде запратен така в небитието. </p>
+                                    <p>Само заради непремислена, зле изработена опаковка!</p>
+                                    <p><span class="description-box__accent">Вашият също. Не падайте в този капан, поемете ръката за помощ на Snejyx.</span></p>
                                 {% else %}
                                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
                                     It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
@@ -56,32 +61,42 @@
         <section class="section section--muted">
             <div class="container">
                 <h2 class="section__title">{{ app.request.locale == 'bg' ? 'Какво получавате от Snejyx:' : 'Benefits' }}</h2>
-                <div class="benefit-pretext">
-                    <div>Обстоен <span class="benefit-highlight">разговор-изследване</span>, за да „изскочат“ вашите цели, замисъл, перспективи</div>
-                    <div>и се изчистят колебания или неясноти. Силен образ и визуален език, който продължава</div>
-                    <div>да работи за вас дълго, след като логото е готово. <span class="benefit-highlight">Лого</span>, което:</div>
-                </div>
 
                 <div class="benefits-grid benefits-grid--single-column">
                     <article class="benefit-card">
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
-                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Отразява същността' : 'Professional' }}</span>
-                            {{ app.request.locale == 'bg' ? 'на вас и бизнеса ви и предава недвусмислени послания.' : 'High quality standards in every detail' }}
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Опаковка,' : 'Professional' }}</span>
+                            {{ app.request.locale == 'bg' ? 'която кара продукта да изпъкне и го свързва с хората' : 'High quality standards in every detail' }}
                         </p>
                     </article>
                     <article class="benefit-card">
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
-                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Отделя от добре познатото' : 'Personalized' }}</span>
-                            {{ app.request.locale == 'bg' ? 'и сигурно работещото, без преиграване с нашумели подходи и трикове.' : 'Tailored to your specific needs' }}
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Зад красивата и атрактивна визия стои цялостна и балансирана концепция.' : 'Fast' }}</span>
+                            {{ app.request.locale == 'bg' ? 'Тя отразява спецификата на продукта и позиционирането му на пазара, таргет клиентите, бранд идентичността.' : 'Efficient process with quick results' }}
                         </p>
                     </article>
                     <article class="benefit-card">
                         <i class="fa-solid fa-wand-sparkles"></i>
                         <p class="benefit-card__text">
-                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Постила сигурна и ясна' : 'Fast' }}</span>
-                            {{ app.request.locale == 'bg' ? 'пътека за създаването на нови визуални проекти – опаковки, изображения за социалните мрежи, банери, видео. ' : 'Efficient process with quick results' }}
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Продуктите ви се открояват на рафта в магазина' : 'Fast' }}</span>
+                            {{ app.request.locale == 'bg' ? 'и не остават дълго на него, защото се „приземяват“ в кошницата на хората.
+Нещо повече, те запазват и използват повторно хубавите опаковки, което ги води отново към покупка. А това означава силна връзка с клиентите и лоялност.' : 'Efficient process with quick results' }}
+                        </p>
+                    </article>
+                    <article class="benefit-card">
+                        <i class="fa-solid fa-wand-sparkles"></i>
+                        <p class="benefit-card__text">
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? 'Ясна и убедителна комуникация.' : 'Fast' }}</span>
+                            {{ app.request.locale == 'bg' ? 'Опаковката бързо казва на клиента какъв е продуктът, представя разбираемо и мотивиращо неговите предимства, ключова информация (съставки, начин на употреба).' : 'Efficient process with quick results' }}
+                        </p>
+                    </article>
+                    <article class="benefit-card">
+                        <i class="fa-solid fa-wand-sparkles"></i>
+                        <p class="benefit-card__text">
+                            <span class="benefit-card__title">{{ app.request.locale == 'bg' ? '' : 'Fast' }}</span>
+                            {{ app.request.locale == 'bg' ? 'Тя е в естествена интеграция с други рекламни материали, кампании в точката на продажба, дигиталното присъствие, активностите в социалните мрежи.' : 'Efficient process with quick results' }}
                         </p>
                     </article>
                 </div>
@@ -95,53 +110,49 @@
                 <div class="packages-grid">
                     {# Package 1 #}
                     <article class="package-card">
-                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Векторизиране на лого' : 'Starter' }}</h3>
+                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Етикет' : 'Starter' }}</h3>
                         <ul class="package-card__details">
-                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Ръчно прерисуване' : 'Deadline' }}</span></li>
-                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">1</span</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Цветни варианти' : 'End Files' }}: <span class="package-card__details-bold">2</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">2</span</li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Следване на бранд идентичността' : 'Deadline' }}</span></li>
                             <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">2</span</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Цветови профили' : 'End Files' }}: <span class="package-card__details-bold">CMYK и RGB</span></li>
-                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: <span class="package-card__details-bold">AI, PNG, SVG, JPEG</span></li>
-                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'PDF на кратко ръководство' : 'End Files' }}<span></li>
-                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 1 работен ден след 50% авансово плащане</span></li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Предпечатна подготовка' : 'Deadline' }}</span></li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'PDF файл за печат' : 'Deadline' }}</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 3 работни дни след 50% авансово плащане</span></li>
                             <li>{{ app.request.locale == 'bg' ? '* Получавате файловете на избрания финализиран вариант' : 'End Files' }}</li>
                         </ul>
-                        <div class="package-card__price">50-100</div>
+                        <div class="package-card__price">50-150</div>
                     </article>
 
                     {# Package 2 #}
                     <article class="package-card package-card--featured">
                         <div class="package-card__badge">{{ app.request.locale == 'bg' ? 'Популярно' : 'Popular' }}</div>
-                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Дизайн на лого Mини' : 'Professional' }}</h3>
+                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Етикети Серия' : 'Professional' }}</h3>
                         <ul class="package-card__details">
-                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">1</span</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Цветни варианти' : 'End Files' }}: <span class="package-card__details-bold">3</span></li>
-                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">3</span</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Цветови профили' : 'End Files' }}: <span class="package-card__details-bold">CMYK и RGB</span></li>
-                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: <span class="package-card__details-bold">AI, PNG, SVG, JPEG</span></li>
-                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'PDF на кратко ръководство' : 'End Files' }}<span></li>
-                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 3 работен ден след 50% авансово плащане</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Брой етикети' : 'Corrections' }}: <span class="package-card__details-bold">3</span</li>
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">2 на етикет</span</li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Следване на бранд идентичността' : 'Deadline' }}</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">2</span</li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Предпечатна подготовка' : 'Deadline' }}</span></li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'PDF файл за печат' : 'Deadline' }}</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 5 работни дни след 50% авансово плащане</span></li>
                             <li>{{ app.request.locale == 'bg' ? '* Получавате файловете на избрания финализиран вариант' : 'End Files' }}</li>
                         </ul>
-                        <div class="package-card__price">150</div>
+                        <div class="package-card__price">120-380</div>
                     </article>
 
                     {# Package 3 #}
                     <article class="package-card">
-                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Дизайн на лого Макси' : 'Premium' }}</h3>
+                        <h3 class="package-card__name">{{ app.request.locale == 'bg' ? 'Дизайн на кутия (по готов шаблон)' : 'Premium' }}</h3>
                         <ul class="package-card__details">
-                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">3</span</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Цветни варианти' : 'End Files' }}: <span class="package-card__details-bold">3</span></li>
-                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">3</span</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Цветови профили' : 'End Files' }}: <span class="package-card__details-bold">CMYK и RGB</span></li>
-                            <li>{{ app.request.locale == 'bg' ? 'Крайни файлове' : 'End Files' }}: <span class="package-card__details-bold">AI, PNG, SVG, JPEG</span></li>
-                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'PDF на кратко ръководство' : 'End Files' }}<span></li>
-                            <li class="highlight">{{ app.request.locale == 'bg' ? 'Бонус: Дизайн на двустранна визитка' : 'End Files' }}</li>
-                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 5 работен ден след 50% авансово плащане</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Концепции' : 'Corrections' }}: <span class="package-card__details-bold">2</span</li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Следване на бранд идентичността' : 'Deadline' }}</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Кръгове ревизии' : 'End Files' }}: <span class="package-card__details-bold">2</span</li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'Предпечатна подготовка' : 'Deadline' }}</span></li>
+                            <li><span class="package-card__details-bold">{{ app.request.locale == 'bg' ? 'PDF файл за печат' : 'Deadline' }}</span></li>
+                            <li>{{ app.request.locale == 'bg' ? 'Срок' : 'End Files' }}: <span class="package-card__details-bold">до 4 работни дни след 50% авансово плащане</span></li>
                             <li>{{ app.request.locale == 'bg' ? '* Получавате файловете на избрания финализиран вариант' : 'End Files' }}</li>
                         </ul>
-                        <div class="package-card__price">280</div>
+                        <div class="package-card__price">100-200</div>
                     </article>
                 </div>
             </div>
@@ -150,7 +161,7 @@
         <section class="section">
             <div class="container">
                 <div class="service-button-container">
-                    <a href="#" class="order-button">{{ app.request.locale == 'bg' ? 'Искам Лого' : 'I want a Logo' }}</a>
+                    <a href="#" class="order-button">{{ app.request.locale == 'bg' ? 'Дайте живот на продукта' : 'I want a Logo' }}</a>
                 </div>
             </div>
         </section>
