@@ -72,6 +72,26 @@ about:
         Write a short introduction here — who you are, what you do, and what
         drives your work. This section is a placeholder ready for your own words.
 
+process:
+    title: 'My workflow'
+    step: 'Step'
+    steps:
+        consultation:
+            title: 'Consultation'
+            text: 'We meet online so I can understand what you are looking for (single slices of the cake or the whole one) and which ingredients to use so you get what you want.'
+        offer:
+            title: 'Offer'
+            text: 'I send you an offer describing the prices, services and terms. If you accept it, we start working on your dreams.'
+        sketches:
+            title: 'Creativity with a pinch of magic'
+            text: 'I call on the muse of inspiration and draw sketches, and the ideas take shape and substance. I send you the sketches for approval. If it turns out we see things differently, I make corrections so that we meet at one point.'
+        digital:
+            title: 'Technology takes its turn'
+            text: 'The sketches take digital form, and then I send them to you for the final word. I make improvements when needed, after discussing them in detail.'
+        delivery:
+            title: 'Serving the design creation'
+            text: 'I hand over all the files, including the working ones.'
+
 footer:
     copyright: '© %year% Snejyx. All rights reserved.'
 

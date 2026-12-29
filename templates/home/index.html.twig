@@ -91,19 +91,30 @@
             </div>
         </section>
 
-        <section class="section" style="display: none">
+        <section id="process" class="section process" data-controller="process-steps"
+                 data-action="scroll@window->process-steps#update:passive resize@window->process-steps#update:passive">
             <div class="container">
-                <h2 class="section__title">{{ 'about.title'|trans }}</h2>
-                <div class="home-process-steps-wrapper">
-                    <ul class="home-process-steps">
-                        <li class="home-process-steps-item is-done"><strong>Post a contest</strong></li>
-                        <li class="home-process-steps-item is-done"><strong>Award an entry</strong>
-                        Got more entries that you love? Buy more entries anytime! Just hover on your favorite entry and click the Buy button
+                <h2 class="section__title">{{ 'process.title'|trans }}</h2>
+                <ol class="process__list" data-process-steps-target="list">
+                    <svg class="process__path" aria-hidden="true">
+                        <polyline class="process__path-base" data-process-steps-target="base"/>
+                        <polyline class="process__path-fill" data-process-steps-target="fill"/>
+                    </svg>
+                    {% for step in ['consultation', 'offer', 'sketches', 'digital', 'delivery'] %}
+                        <li class="process__step" data-process-steps-target="step">
+                            <span class="process__star" data-process-steps-target="star" aria-hidden="true">
+                                <svg viewBox="0 0 40 40"><path d="M20 2C22 14 26 18 38 20C26 22 22 26 20 38C18 26 14 22 2 20C14 18 18 14 20 2Z"/></svg>
+                            </span>
+                            <div class="process__card">
+                                <span class="process__number">{{ loop.index }}. {{ ('process.steps.' ~ step ~ '.title')|trans }}</span>
+                                <p class="process__text">{{ ('process.steps.' ~ step ~ '.text')|trans }}</p>
+                            </div>
                         </li>
-                        <li class="home-process-steps-item current"><strong>Post a contest</strong></li>
-                        <li class="home-process-steps-item"><strong>Handover</strong></li>
-                        <li class="home-process-steps-item"><strong>Provide feedback</strong></li>
-                    </ul>
+                    {% endfor %}
+                </ol>
+
+                <div class="home-cta-wrapper">
+                    <a href="#" class="home-cta">Разгледай портфолиото</a>
                 </div>
             </div>
         </section>
