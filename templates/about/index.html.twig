@@ -9,8 +9,7 @@
         <section class="section section--below-header">
             <div class="container za-split">
                 <div>
-                    <h1 class="za-title">{{ 'about_page.title'|trans }}</h1>
-                    <p class="za-lead">{{ 'about_page.lead'|trans }}</p>
+                    <p class="za-intro">{{ 'about_page.intro'|trans|raw }}</p>
                 </div>
                 <div>
                     <svg class="about-photo" viewBox="100 160 980 1340" role="img" aria-label="{{ 'about_page.photo_alt'|trans }}">
@@ -28,6 +27,10 @@
 
         <section class="section">
             <div class="container">
+                <header class="za-story">
+                    <h1 class="za-title">{{ 'about_page.title'|trans }}</h1>
+                    <p class="za-lead">{{ 'about_page.lead'|trans }}</p>
+                </header>
                 <ol class="za-line">
                     <li>
                         <span class="za-line__star" aria-hidden="true">✦</span>
@@ -93,19 +96,19 @@
                 <h2 class="section__title za-heading">{{ 'about_page.interests.title'|trans }}</h2>
                 <div class="za-bento">
                     <div class="za-card za-card--wide">
-                        <h3 class="za-card__title"><span aria-hidden="true">🎮</span> {{ 'about_page.interests.together.title'|trans }}</h3>
+                        <h3 class="za-card__title"><i class="fa-solid fa-gamepad" aria-hidden="true"></i> {{ 'about_page.interests.together.title'|trans }}</h3>
                         <p>{{ 'about_page.interests.together.text'|trans }}</p>
                     </div>
                     <div class="za-card">
-                        <h3 class="za-card__title"><span aria-hidden="true">🎨</span> {{ 'about_page.interests.inspiration.title'|trans }}</h3>
+                        <h3 class="za-card__title"><i class="fa-solid fa-wand-sparkles" aria-hidden="true"></i> {{ 'about_page.interests.inspiration.title'|trans }}</h3>
                         <p>{{ 'about_page.interests.inspiration.text'|trans }}</p>
                     </div>
                     <div class="za-card">
-                        <h3 class="za-card__title"><span aria-hidden="true">🐾</span> {{ 'about_page.interests.pets.title'|trans }}</h3>
+                        <h3 class="za-card__title"><i class="fa-solid fa-dog" aria-hidden="true"></i> {{ 'about_page.interests.pets.title'|trans }}</h3>
                         <p>{{ 'about_page.interests.pets.text'|trans }}</p>
                     </div>
                     <div class="za-card za-card--wide">
-                        <h3 class="za-card__title"><span aria-hidden="true">🎧</span> {{ 'about_page.interests.culture.title'|trans }}</h3>
+                        <h3 class="za-card__title"><i class="fa-solid fa-headphones" aria-hidden="true"></i> {{ 'about_page.interests.culture.title'|trans }}</h3>
                         <p>{{ 'about_page.interests.culture.text'|trans }}</p>
                     </div>
                 </div>

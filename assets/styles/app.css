@@ -2095,10 +2095,13 @@ a.lang-switch__item:focus-visible {
 }
 
 /* ---------- About page (/za-men) ---------- */
+.za-accent { color: var(--color-yellow); }
 .za-split { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; }
 .za-title, .za-heading, .za-card__title { font-family: var(--font-display); line-height: 1.2; }
-.za-title { font-size: clamp(2rem, 4.5vw, 2.8rem); }
+.za-title { font-size: clamp(2rem, 4.5vw, 2.8rem); color: var(--color-yellow); }
 .za-lead { color: var(--color-muted); font-size: 1.2rem; }
+.za-intro { font-size: 1.2rem; line-height: 1.8; }
+.za-story { margin: 2rem 0 2.5rem; text-align: center; }
 .za-heading { color: var(--color-yellow); font-size: clamp(1.75rem, 3.8vw, 2.2rem); }
 
 /* Timeline: cards alternate around a dashed line with a star per step */
@@ -2124,6 +2127,9 @@ a.lang-switch__item:focus-visible {
 .za-interests { padding-bottom: 4rem; }
 .za-bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
 .za-card--wide { grid-column: span 2; }
+/* Interest icons: purple circles, left of each card title */
+.za-bento .za-card__title { display: flex; align-items: center; gap: .75rem; }
+.za-bento .za-card__title .svg-inline--fa { box-sizing: border-box; flex: none; width: 46px; height: 46px; padding: 10px; border-radius: 100%; background-color: var(--color-purple); border: 2px solid var(--color-line-strong); color: var(--color-text); }
 
 @media (max-width: 767px) {
     .za-split, .za-bento { grid-template-columns: 1fr; }
