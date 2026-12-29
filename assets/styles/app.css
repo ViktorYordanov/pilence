@@ -1291,8 +1291,7 @@ a.lang-switch__item:focus-visible {
 }
 
 .reviews__name {
-    font-family: var(--font-display);
-    font-style: italic;
+    font-family: var(--font-display), serif;
     font-size: 1.7rem;
     line-height: 1.2;
     color: var(--color-yellow);
