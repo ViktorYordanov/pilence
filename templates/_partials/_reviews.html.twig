@@ -1,0 +1,108 @@
+{# Client reviews carousel.
+   The reviews are kept in this list for now (no translations).
+   To move them to the database later, pass `reviews` in from the controller and delete the list. #}
+{% set reviews = [
+    {
+        name: 'Богомила Найденова',
+        description: '„Твоето здраве“',
+        url: 'http://tvoetozdrave.com/',
+        url_label: 'tvoetozdrave.com',
+        text: [
+            'Работих със Снежана във връзка със създаването на етикет за хранителната добавка Deep Rest. Останах изключително доволна, защото през цялото време тя държеше на комуникацията, съобразяваше се с всяка моя молба, а освен това творческият ѝ поглед върху нещата допринесе за това да улови ползите на добавката и да ги вплете във визията ѝ. Коректно, професионално отношение, което ме остави удовлетворена и готова да работя и върху бъдещи проекти с помощта на Снежана.',
+        ],
+    },
+    {
+        name: 'Даниела Брестенска',
+        description: 'Автор на Сниф (Sniff)',
+        url: null,
+        url_label: null,
+        text: [
+            'Със Снежи работихме заедно по дизайна на семейната игра с карти Сниф ( Sniff ) и останах изключително доволна от работата и. През целия процес беше много мила, отзивчива и лесна за комуникация. Спазваше всички уговорени срокове, работеше бързо и винаги предлагаше добри идеи и решения, които подобряваха крайния резултат. Тя подхожда с внимание към детайла и истинско желание проектът да се получи по най-добрия начин. С удоволствие бих работила с нея отново и я препоръчвам на всеки, който търси надежден, креативен и професионален дизайнер.',
+        ],
+    },
+    {
+        name: 'Мартин Дачев',
+        description: 'РГС ООД',
+        url: null,
+        url_label: null,
+        text: [
+            "Работата със Снежи беше прекрасна\nВсичко беше на високо ниво и изпълни всяко едно мое желание\nПрепоръчвам с две ръце",
+        ],
+    },
+    {
+        name: 'Радостина Ризова',
+        description: 'Healthist',
+        url: null,
+        url_label: null,
+        text: [
+            'Работата със Снежана е истинско удоволствие и пример за професионализъм, който рядко се среща. Тя умее да задава точните въпроси, за да разбере в дълбочина същността на бранда, слуша внимателно и винаги остава отворена към обратна връзка. Идеите ѝ са креативни, добре аргументирани и съобразени с реалните нужди на проекта.',
+            'Снежана има изключително силно чувство за естетика и последователност – всяко решение е обмислено, всяка визуална посока е подкрепена с ясна логика. Работи бързо, организирано и с внимание към детайла, което прави процеса лек, структуриран и вдъхновяващ.',
+            'Освен професионалните качества, тя носи и много човешко отношение: спокойствие, търпение и готовност да обясни, да предложи алтернативи и да намери най-доброто решение. Благодарение на нея изградихме цялостна идентичност, която отразява нашите ценности и визия по начин, който ни кара да се гордеем.',
+            'Ние от Healthist препоръчваме Снежана с две ръце – за всеки, който търси професионалист, способен да превърне идеите в силна, смислена и красива бранд идентичност.',
+        ],
+    },
+    {
+        name: 'Лили Панайотова',
+        description: 'Green Path',
+        url: null,
+        url_label: null,
+        text: [
+            'Със Снежи ни срещна съдбата - в професионална група за дигитални дизайнери в една от социалните мрежи, в момент, в който бяхме в търсене на правилния човек за нашия бранд. Бяхме направили няколко опита да открием дизайнер, който да пресъздаде идеите ни по уникален и разпознаваем начин, но все нещо не достигаше.',
+            'Още от самото начало Снежи се оказа точният човек за нас. Тя ни спечели с няколко свои качества. Умее с малко думи да разбере от какво имаме нужда и да създаде визия, която не просто отговаря на очакванията ни, а често ги надминава. Винаги спазва договорените срокове, което ни дава спокойствие, че можем да разчитаме на нея. Освен това е изключително толерантен и емпатичен човек, който същевременно умее аргументирано да защитава професионалното си мнение.',
+            'В работата ни до момента Снежи беше до нас във всеки проект, който изискваше креативна визия и дизайн. Тя изгради бранд идентичността на новата ни обучителна програма, като създаде логото, дизайна на презентациите, визиите за лендинг страницата и цялостната визуална концепция, която се превърна в разпознаваемия облик на програмата. И до днес тя е неизменна част от процеса по създаване на съдържанието ни за социалните мрежи.',
+            'Снежи е много повече от дизайнер за нас - тя е неделима част от екипа, който изгражда нашето дигитално присъствие. Приносът ѝ не се изчерпва със създаването на красиви визии. Тя е ценен партньор и консултант, който ни помага да превърнем визуалната комуникация в инструмент за постигане на целите, които си поставяме.',
+            'Мога да разкажа още много за съвместната ни работа със Снежи, но вярвам, че най-добрата препоръка е портфолиото ѝ. Разгледайте проектите ѝ и сами ще се убедите колко талантлив и ценен партньор е тя.',
+        ],
+    },
+] %}
+
+<section id="reviews" class="section reviews" aria-roledescription="carousel" aria-labelledby="reviews-title"
+         data-controller="reviews"
+         data-reviews-more-value="{{ 'reviews.read_more'|trans }}"
+         data-reviews-less-value="{{ 'reviews.read_less'|trans }}"
+         data-action="keydown.left->reviews#previous keydown.right->reviews#next resize@window->reviews#refresh">
+    <div class="container">
+        <h2 id="reviews-title" class="section__title">{{ 'reviews.title'|trans }}</h2>
+
+        <div class="reviews__stage">
+            <div class="reviews__viewport" data-reviews-target="viewport"
+                 data-action="touchstart->reviews#touchStart:passive touchend->reviews#touchEnd touchcancel->reviews#touchCancel pointerenter->reviews#hoverStart pointerleave->reviews#hoverEnd">
+                <div class="reviews__track" data-reviews-target="track">
+                    {% for review in reviews %}
+                        <figure class="reviews__slide" data-reviews-target="slide">
+                            <blockquote class="reviews__text" data-reviews-target="text">
+                                {% for paragraph in review.text %}
+                                    <p>{{ paragraph|nl2br }}</p>
+                                {% endfor %}
+                            </blockquote>
+                            <button type="button" class="reviews__more" aria-expanded="false" hidden
+                                    data-reviews-target="more" data-action="reviews#toggle">
+                                <span class="reviews__more-label">{{ 'reviews.read_more'|trans }}</span>
+                                <span class="reviews__more-arrow" aria-hidden="true">&rarr;</span>
+                            </button>
+                            <figcaption class="reviews__author">
+                                <span class="reviews__name">{{ review.name }}</span>
+                                <span class="reviews__description">{{ review.description }}</span>
+                                {% if review.url %}
+                                    <a class="reviews__link" href="{{ review.url }}" target="_blank" rel="noopener">{{ review.url_label }} &#8599;</a>
+                                {% endif %}
+                            </figcaption>
+                        </figure>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <div class="reviews__controls">
+            <button type="button" class="reviews__arrow" data-action="reviews#previous" aria-label="{{ 'reviews.previous'|trans }}">&larr;</button>
+            <div class="reviews__dots">
+                {% for review in reviews %}
+                    <button type="button" class="reviews__dot" aria-label="{{ review.name }}"
+                            data-reviews-target="dot" data-action="reviews#select"
+                            data-reviews-index-param="{{ loop.index0 }}"></button>
+                {% endfor %}
+            </div>
+            <button type="button" class="reviews__arrow" data-action="reviews#next" aria-label="{{ 'reviews.next'|trans }}">&rarr;</button>
+        </div>
+    </div>
+</section>

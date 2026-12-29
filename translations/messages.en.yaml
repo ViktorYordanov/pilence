@@ -92,6 +92,13 @@ process:
             title: 'Serving the design creation'
             text: 'I hand over all the files, including the working ones.'
 
+reviews:
+    title: 'What clients say'
+    read_more: 'Read more'
+    read_less: 'Show less'
+    previous: 'Previous review'
+    next: 'Next review'
+
 footer:
     copyright: '© %year% Snejyx. All rights reserved.'
 
