@@ -1,0 +1,117 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'about_page.page_title'|trans }}{% endblock %}
+
+{% block body %}
+    {{ include('_partials/_header.html.twig', {active: 'about'}) }}
+
+    <main>
+        <section class="section section--below-header">
+            <div class="container za-split">
+                <div>
+                    <h1 class="za-title">{{ 'about_page.title'|trans }}</h1>
+                    <p class="za-lead">{{ 'about_page.lead'|trans }}</p>
+                </div>
+                <div>
+                    <svg class="about-photo" viewBox="100 160 980 1340" role="img" aria-label="{{ 'about_page.photo_alt'|trans }}">
+                        <defs>
+                            <path id="za-splash" d="M560 215C800 190 1010 360 990 590C975 760 1050 900 1000 1130C950 1370 760 1460 560 1440C340 1470 190 1330 205 1100C215 940 130 820 185 580C230 360 350 235 560 215Z"/>
+                            <clipPath id="za-clip"><use href="#za-splash"/></clipPath>
+                        </defs>
+                        <use href="#za-splash" class="about-photo__back about-photo__back--bottom"/>
+                        <use href="#za-splash" class="about-photo__back about-photo__back--top"/>
+                        <image href="{{ asset('images/snezhi-portrait.webp') }}" x="68" y="200" width="992" height="1334" clip-path="url(#za-clip)"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <ol class="za-line">
+                    <li>
+                        <span class="za-line__star" aria-hidden="true">✦</span>
+                        <div class="za-card">
+                            <h2 class="za-card__title">{{ 'about_page.steps.childhood.label'|trans }}</h2>
+                            <p>{{ 'about_page.steps.childhood.p1'|trans }}</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="za-line__star" aria-hidden="true">✦</span>
+                        <div class="za-card">
+                            <h2 class="za-card__title">{{ 'about_page.steps.third_grade.label'|trans }}</h2>
+                            <p>{{ 'about_page.steps.third_grade.p1'|trans }}</p>
+                            <p>{{ 'about_page.steps.third_grade.p2'|trans }}</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="za-line__star" aria-hidden="true">✦</span>
+                        <div class="za-card">
+                            <h2 class="za-card__title">{{ 'about_page.steps.teacher.label'|trans }}</h2>
+                            <p>{{ 'about_page.steps.teacher.p1'|trans }}</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="za-line__star" aria-hidden="true">✦</span>
+                        <div class="za-card">
+                            <h2 class="za-card__title">{{ 'about_page.steps.school.label'|trans }}</h2>
+                            <p>{{ 'about_page.steps.school.p1'|trans }}</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="za-line__star" aria-hidden="true">✦</span>
+                        <div class="za-card">
+                            <h2 class="za-card__title">{{ 'about_page.steps.university.label'|trans }}</h2>
+                            <p>{{ 'about_page.steps.university.p1'|trans }}</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="za-line__star" aria-hidden="true">✦</span>
+                        <div class="za-card">
+                            <h2 class="za-card__title">{{ 'about_page.steps.brand.label'|trans }}</h2>
+                            <p>{{ 'about_page.steps.brand.p1'|trans }}</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="za-split za-mascot">
+                    <img class="za-mascot__image" src="{{ asset('images/chopi.webp') }}" alt="{{ 'about_page.mascot_alt'|trans }}" width="508" height="600">
+                    <div>
+                        <h2 class="za-heading">{{ 'about_page.mascot.title'|trans }}</h2>
+                        <p>{{ 'about_page.mascot.text'|trans }}</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section za-interests">
+            <div class="container">
+                <h2 class="section__title za-heading">{{ 'about_page.interests.title'|trans }}</h2>
+                <div class="za-bento">
+                    <div class="za-card za-card--wide">
+                        <h3 class="za-card__title"><span aria-hidden="true">🎮</span> {{ 'about_page.interests.together.title'|trans }}</h3>
+                        <p>{{ 'about_page.interests.together.text'|trans }}</p>
+                    </div>
+                    <div class="za-card">
+                        <h3 class="za-card__title"><span aria-hidden="true">🎨</span> {{ 'about_page.interests.inspiration.title'|trans }}</h3>
+                        <p>{{ 'about_page.interests.inspiration.text'|trans }}</p>
+                    </div>
+                    <div class="za-card">
+                        <h3 class="za-card__title"><span aria-hidden="true">🐾</span> {{ 'about_page.interests.pets.title'|trans }}</h3>
+                        <p>{{ 'about_page.interests.pets.text'|trans }}</p>
+                    </div>
+                    <div class="za-card za-card--wide">
+                        <h3 class="za-card__title"><span aria-hidden="true">🎧</span> {{ 'about_page.interests.culture.title'|trans }}</h3>
+                        <p>{{ 'about_page.interests.culture.text'|trans }}</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    {{ include('_partials/_footer.html.twig') }}
+{% endblock %}

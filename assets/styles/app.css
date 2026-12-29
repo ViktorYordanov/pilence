@@ -2093,3 +2093,44 @@ a.lang-switch__item:focus-visible {
         gap: 2rem;
     }
 }
+
+/* ---------- About page (/za-men) ---------- */
+.za-split { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; }
+.za-title, .za-heading, .za-card__title { font-family: var(--font-display); line-height: 1.2; }
+.za-title { font-size: clamp(2rem, 4.5vw, 2.8rem); }
+.za-lead { color: var(--color-muted); font-size: 1.2rem; }
+.za-heading { color: var(--color-yellow); font-size: clamp(1.75rem, 3.8vw, 2.2rem); }
+
+/* Timeline: cards alternate around a dashed line with a star per step */
+.za-line { display: flow-root; position: relative; margin: 1rem 0; padding: 0; list-style: none; }
+.za-line::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; border-left: 2px dashed var(--color-blue); }
+/* Each column stacks on its own, so there are no large gaps between cards */
+.za-line li { position: relative; float: left; clear: left; width: 50%; padding: 0 2.5rem 38px 0; }
+.za-line li:nth-child(even) { float: right; clear: right; padding: 0 0 38px 2.5rem; }
+.za-line li:nth-child(2) { margin-top: 60px; }
+/* Dashed connector from each star to its card */
+.za-line li::after { content: ""; position: absolute; top: 27px; right: 12px; width: 28px; border-top: 2px dashed var(--color-blue); }
+.za-line li:nth-child(even)::after { right: auto; left: 12px; }
+.za-line__star { position: absolute; top: 14px; right: -13px; color: var(--color-yellow); font-size: 28px; line-height: 1; }
+.za-line li:nth-child(even) .za-line__star { right: auto; left: -11px; }
+
+.za-card { padding: 1.4rem; border-radius: var(--radius); background: var(--color-surface); }
+.za-card p { margin: .4em 0; }
+.za-card__title { margin: 0 0 .5rem; color: var(--color-blue); font-size: 1.4rem; }
+
+.za-mascot { grid-template-columns: 1fr 1.4fr; padding: 2.25rem; border-radius: 24px; background: var(--color-bg-muted); }
+.za-mascot__image { display: block; width: 280px; max-width: 100%; height: auto; margin-inline: auto; }
+
+.za-interests { padding-bottom: 4rem; }
+.za-bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+.za-card--wide { grid-column: span 2; }
+
+@media (max-width: 767px) {
+    .za-split, .za-bento { grid-template-columns: 1fr; }
+    .za-card--wide { grid-column: auto; }
+    .za-mascot { padding: 1.5rem; }
+    .za-line::before { left: 8px; }
+    .za-line li, .za-line li:nth-child(even) { float: none; width: 100%; margin: 0; padding: 0 0 1.5rem 2rem; }
+    .za-line li::after, .za-line li:nth-child(even)::after { right: auto; left: 22px; width: 10px; }
+    .za-line__star, .za-line li:nth-child(even) .za-line__star { right: auto; left: -3px; }
+}

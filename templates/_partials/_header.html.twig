@@ -33,7 +33,7 @@
                     </ul>
                 </li>
                 <li><a href="{{ path('app_portfolio') }}" class="{{ active == 'portfolio' ? 'is-active' : '' }}">{{ 'nav.portfolio'|trans }}</a></li>
-                <li><a href="{{ path('app_home') }}#about">{{ 'nav.about'|trans }}</a></li>
+                <li><a href="{{ path('app_about') }}" class="{{ active == 'about' ? 'is-active' : '' }}">{{ 'nav.about'|trans }}</a></li>
                 <li><a href="{{ path('app_home') }}#contacts" class="contacts_item">{{ 'nav.contacts'|trans }}</a></li>
             </ul>
             {{ include('_partials/_language_switcher.html.twig') }}
