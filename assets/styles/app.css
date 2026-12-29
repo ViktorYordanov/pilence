@@ -1298,16 +1298,6 @@ a.lang-switch__item:focus-visible {
     color: var(--color-yellow);
 }
 
-.reviews__name::before {
-    content: "";
-    display: inline-block;
-    width: 2.5rem;
-    height: 2px;
-    margin-right: .7rem;
-    vertical-align: middle;
-    background-color: var(--color-accent);
-}
-
 .reviews__description {
     font-size: .9rem;
     color: var(--color-muted);
